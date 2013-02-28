@@ -4,7 +4,7 @@
 [4]: https://github.com/blog/831-issues-2-0-the-next-generation "Github Issue Tracker"
 [5]: http://betterspecs.org/#factories "Use factories instead of fixtures"
 [6]: https://github.com/pvande/differ "Differ Gem"
-[7]: https://github.com/didnotread/ToSBack3/issues "ToSBack3 Issue Tracker"
+[7]: https://github.com/tosdr/ToSBack3/issues "ToSBack3 Issue Tracker"
 [8]: http://railscasts.com/episodes/328-twitter-bootstrap-basics "Railscasts: Bootstrap Basics"
 [9]: http://sass-lang.com/ "Sass CSS Preprocessor"
 [skinny]: http://weblog.jamisbuck.org/2006/10/18/skinny-controller-fat-model "Skinny Controller, Fat Model"
