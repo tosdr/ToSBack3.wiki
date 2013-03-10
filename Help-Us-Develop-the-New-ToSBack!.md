@@ -37,7 +37,7 @@ This how the models should be associated:
 
 ### Storing the versions
 
-With [TOSBack2][tosback2], the focus was just to get the scraper working with a good set of rules to use as a foundation. The HTML was being stripped from the crawl data [with the 'sanitize' gem][https://github.com/tosdr/tosback2/blob/master/rubycode/tosback.rb#L242].
+With [TOSBack2][tosback2], the focus was just to get the scraper working with a good set of rules to use as a foundation. The HTML was being stripped from the crawl data [with the 'sanitize' gem](https://github.com/tosdr/tosback2/blob/master/rubycode/tosback.rb#L242).
 
 In the new version of TOSBack, we will most likely keep the full archive in the database and filter the content using xpath. (Even then, we would probably only store a new version the full archive if something within the CSS selector changed or we would be saving every new useless change, e.g. new comments, related articles, etc..) The final implementation will try to balance full archive flexibility with security and performance.
 
