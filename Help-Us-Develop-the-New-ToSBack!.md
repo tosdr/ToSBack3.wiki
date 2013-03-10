@@ -1,4 +1,4 @@
-[1]: https://github.com/JimmStout/ToSBack3
+[1]: https://github.com/tosdr/ToSBack3
 [2]: https://www.eff.org/deeplinks/2013/01/campus-party-brazil-hackathon-liberty-enhancing-tech-project-tosback "TOSBack Hackathon at Campus Party Brazil"
 [3]: http://www.jamesshore.com/Blog/Red-Green-Refactor.html "Red-Green-Refactor"
 [4]: https://github.com/blog/831-issues-2-0-the-next-generation "Github Issue Tracker"
@@ -7,11 +7,12 @@
 [7]: https://github.com/tosdr/ToSBack3/issues "ToSBack3 Issue Tracker"
 [8]: http://railscasts.com/episodes/328-twitter-bootstrap-basics "Railscasts: Bootstrap Basics"
 [9]: http://sass-lang.com/ "Sass CSS Preprocessor"
-[skinny]: http://weblog.jamisbuck.org/2006/10/18/skinny-controller-fat-model "Skinny Controller, Fat Model"
-[pagination_101]: https://gist.github.com/622561 "Pagination 101"
 [annotate]: https://github.com/ctran/annotate_models "Annotate Gem"
 [layouts]: http://guides.rubyonrails.org/layouts_and_rendering.html "Ruby on Rails Guides: Layouts and Rendering"
+[pagination_101]: https://gist.github.com/622561 "Pagination 101"
 [rulecontrib]: https://www.eff.org/deeplinks/2013/01/campus-party-hackathon-making-rule-contribution-tosback "TOSBack Hackathon: How to Make a Rule Contribution"
+[skinny]: http://weblog.jamisbuck.org/2006/10/18/skinny-controller-fat-model "Skinny Controller, Fat Model"
+[tosback2]: https://github.com/tosdr/tosback2 "TOSBack2"
 [XSS]: http://guides.rubyonrails.org/security.html#cross-site-scripting-xss "Cross-Site Scripting"
 
 Help Us Develop the New ToSBack!
@@ -30,9 +31,17 @@ Here's a basic description of how it should come together:
 1. Approving crawls will replace the current data in the policies table and add a row to the versions table.
 	* ToSBack will email users that have subscribed to the policy being changed.
 
-And this how the models should be associated:
+This how the models should be associated:
 
 ![ToSBack Model Associations](http://jimmstout.com/wp-content/uploads/2013/01/tosbackdb.png)
+
+### Storing the versions
+
+With [TOSBack2][tosback2], the focus was just to get the scraper working with a good set of rules to use as a foundation. The HTML was being stripped from the crawl data [with the 'sanitize' gem][https://github.com/tosdr/tosback2/blob/master/rubycode/tosback.rb#L242].
+
+In the new version of TOSBack, we will most likely keep the full archive in the database and filter the content using xpath. (Even then, we would probably only store a new version the full archive if something within the CSS selector changed or we would be saving every new useless change, e.g. new comments, related articles, etc..) The final implementation will try to balance full archive flexibility with security and performance.
+
+### Contributing!
 
 Would you like to contribute? Awesome! Here are some general guidelines to remember:
 
