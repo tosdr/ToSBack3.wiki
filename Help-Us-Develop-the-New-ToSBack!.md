@@ -7,6 +7,7 @@
 [8]: http://railscasts.com/episodes/328-twitter-bootstrap-basics "Railscasts: Bootstrap Basics"
 [9]: http://sass-lang.com/ "Sass CSS Preprocessor"
 [annotate]: https://github.com/ctran/annotate_models "Annotate Gem"
+[partials]: http://guides.rubyonrails.org/layouts_and_rendering.html#using-partials "Rails Guide: Layouts and Partials"
 [rulecontrib]: https://www.eff.org/deeplinks/2013/01/campus-party-hackathon-making-rule-contribution-tosback "TOSBack Hackathon: How to Make a Rule Contribution"
 [schema]: https://github.com/tosdr/ToSBack3/blob/master/db/schema.rb "ToSBack3's DB Schema"
 [skinny]: http://weblog.jamisbuck.org/2006/10/18/skinny-controller-fat-model "Skinny Controller, Fat Model"
@@ -59,7 +60,7 @@ Now, we have a separate DB table called "notifications" that's being modified by
 * Use the crawler code from ToSBack2 as a foundation, but update it to work with our ActiveRecord models.
 * Strip out the authentication code for now so we can focus on getting a working diff system out there.
 	* (use devise later)
-* Maybe use [partials][layouts] to build some extra content for some of the pages that seem empty.
+* Maybe use [partials][] to build some extra content for some of the pages that seem empty.
 * Modify the index page to use updated versions from our policies table _as_ the notifications instead of having a separate table.
 * Secure any location that may be vulnerable to [XSS][].
 
