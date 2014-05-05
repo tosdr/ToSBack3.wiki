@@ -54,9 +54,8 @@ Would you like to contribute? Awesome! Here are some general guidelines to remem
 
 ### Here are some tasks to get us started! ###
 
-Now, we have a separate DB table that's being modified by [ToSBack2][tosback2], but one of the next steps is importing the good data that we have in the ToSBack2 repo and crawling sites directly into the ToSBack3 DB. Work is already being done on getting a working import/export for the XML rules and the versions that we have stored in text files (see the [rake tasks][tasks]), but we will have to begin to work on how to display those things. Here are some tasks I see in ToSBack's future:
+Now, we have a separate DB table called "notifications" that's being modified by [ToSBack2][tosback2], but one of the next steps is importing the good data that we have in the ToSBack2 repo and crawling sites directly into the ToSBack3 DB. Work is already being done on getting a working import/export for the XML rules and the versions that we have stored in text files (see the [rake tasks][tasks]), but we will have to begin to work on how to display those things. Here are some tasks I see in ToSBack's future:
 
-* Update the CSS for the controllers to match the notifications layout.
 * Use the crawler code from ToSBack2 as a foundation, but update it to work with our ActiveRecord models.
 * Strip out the authentication code for now so we can focus on getting a working diff system out there.
 	* (use devise later)
@@ -66,7 +65,7 @@ Now, we have a separate DB table that's being modified by [ToSBack2][tosback2], 
 
 ### Not a Rails Developer? ###
 
-* Add some [sassy][9] style to it!
+* DRY up the CSS by making it [sassy][9]!
 * Submit a [rule][rulecontrib] to help us build our database of online policies!
 
 ### Have Questions? ###
