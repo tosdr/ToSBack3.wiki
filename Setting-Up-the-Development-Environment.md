@@ -3,8 +3,12 @@
 [ToSBack3]: https://github.com/tosdr/ToSBack3 "ToSBack3 Github Repo"
 [ToSBack2]: https://github.com/tosdr/tosback2 "TOSBack2 Github Repo"
 
+
 Setting Up the Development Environment
 ===
+
+Tip: There is a Dockerfile!
+You can run `docker build .` to easily build this project from source, using the [Dockerfile](https://github.com/tosdr/ToSBack3/blob/master/Dockerfile).
 
 ### Info
 
